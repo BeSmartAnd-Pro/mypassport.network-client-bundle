@@ -1,0 +1,5 @@
+{% set sign_in_label = label|default('Zaloguj się przez mypassport.network'|trans) %}
+<a class="mypassport-signin{{ dark|default(false) ? ' mypassport-signin--dark' : '' }}{{ full_width|default(false) ? ' mypassport-signin--full' : '' }}{{ icon_only|default(false) ? ' mypassport-signin--icon' : '' }}" href="{{ login_url }}"{% if icon_only|default(false) %} aria-label="{{ sign_in_label }}" title="{{ sign_in_label }}"{% endif %}>
+    <img class="mypassport-signin__logo" src="{{ asset('bundles/mypassportclient/mypassport-mark.png') }}" width="26" height="26" alt="">
+    {% if not icon_only|default(false) %}<span>{{ sign_in_label }}</span>{% endif %}
+</a>
