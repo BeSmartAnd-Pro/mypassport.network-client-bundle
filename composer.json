@@ -5,7 +5,7 @@
   "license": "proprietary",
   "require": {
     "php": ">=8.4",
-    "besmartand-pro/mypassport.network-client": "^0.1",
+    "besmartand-pro/mypassport.network-client": "^0.1.2",
     "symfony/framework-bundle": "^7.4 || ^8.0",
     "symfony/twig-bundle": "^7.4 || ^8.0",
     "symfony/translation": "^7.4 || ^8.0"
